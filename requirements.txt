@@ -1,0 +1,13 @@
+# PDF OCR Converter Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
+pytesseract>=0.3.10
+
+# Build dependencies
+pyinstaller>=5.13.0
+
+# Optional: For better performance
+# numpy>=1.24.0  # Uncomment if needed for advanced image processing

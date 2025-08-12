@@ -1,0 +1,30 @@
+# UTF-8
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x4,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0)
+    ),
+  kids=[
+    StringFileInfo(
+      [
+      StringTable(
+        u'040904B0',
+        [StringStruct(u'CompanyName', u'Your Company Name'),
+        StringStruct(u'FileDescription', u'PDF OCR Converter - Convert PDFs to searchable format'),
+        StringStruct(u'FileVersion', u'1.0.0.0'),
+        StringStruct(u'InternalName', u'PDFOCRConverter'),
+        StringStruct(u'LegalCopyright', u'© 2024 Your Company Name. All rights reserved.'),
+        StringStruct(u'OriginalFilename', u'PDFOCRConverter.exe'),
+        StringStruct(u'ProductName', u'PDF OCR Converter'),
+        StringStruct(u'ProductVersion', u'1.0.0.0'),
+        StringStruct(u'Comments', u'Convert regular PDFs into searchable PDFs using OCR')])
+      ]),
+    VarFileInfo([VarStruct(u'Translation', [1033, 1200])])
+  ]
+)
