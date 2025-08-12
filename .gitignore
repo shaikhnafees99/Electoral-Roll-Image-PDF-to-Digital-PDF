@@ -1,7 +1,6 @@
 # Build outputs
 build/
 dist/
-Output/
 *.spec
 
 # Python cache
